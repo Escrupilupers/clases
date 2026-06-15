@@ -1,0 +1,4 @@
+INPUTS / ENTRADAS
+OUTPUTS / SALIDAS
+[[INDUCCION]]
+[[Algoritmo]]
